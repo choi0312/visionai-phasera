@@ -1,0 +1,88 @@
+{
+  "engine": {
+    "model": "Qwen/Qwen3-VL-8B-Instruct",
+    "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+    "tokenizer_revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+    "dtype": "bfloat16",
+    "seed": 20261214,
+    "tensor_parallel_size": 1,
+    "max_model_len": 8192,
+    "max_num_seqs": 48,
+    "max_num_batched_tokens": 8192,
+    "gpu_memory_utilization": 0.9,
+    "enforce_eager": true,
+    "enable_prefix_caching": true,
+    "limit_mm_per_prompt": {
+      "image": 3,
+      "video": 0
+    },
+    "generation_config": "vllm",
+    "disable_log_stats": true
+  },
+  "mvtec": {
+    "generation": {
+      "temperature": 0.0,
+      "max_tokens": 256,
+      "seed": 20261214
+    },
+    "schema": {
+      "type": "object",
+      "properties": {
+        "review": {
+          "type": "integer",
+          "enum": [
+            0,
+            1
+          ]
+        },
+        "evidence": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "review",
+        "evidence"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "komap": {
+    "generation": {
+      "temperature": 0.0,
+      "max_tokens": 4608,
+      "seed": 20261214
+    },
+    "schema": {
+      "type": "object",
+      "properties": {
+        "review": {
+          "type": "integer",
+          "enum": [
+            0,
+            1
+          ]
+        },
+        "primary_pct": {
+          "type": "number"
+        },
+        "eutectic_pct": {
+          "type": "number"
+        },
+        "primary_grid": {
+          "type": "string"
+        },
+        "eutectic_grid": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "review",
+        "primary_pct",
+        "eutectic_pct",
+        "primary_grid",
+        "eutectic_grid"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

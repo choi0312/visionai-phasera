@@ -1,0 +1,136 @@
+{
+  "mvtec": {
+    "order": {
+      "M0": [
+        "common",
+        "output"
+      ],
+      "M1": [
+        "common",
+        "domain",
+        "output"
+      ],
+      "M2": [
+        "common",
+        "domain",
+        "reference",
+        "output"
+      ]
+    },
+    "common": "Inspect the first photo of {product} for a visible manufacturing anomaly. Set review to 1 if it is defective and to 0 if it is normal. Base your decision on visible features.",
+    "output": "Return one JSON object with review (0 or 1) and evidence (one short English sentence describing the specific visible appearance that supports your decision). Do not speculate about causes or consequences.",
+    "categories": {
+      "bottle": [
+        "a glass bottle opening",
+        "An intact rim forms a continuous contour. Check for broken edges, missing glass and foreign matter. Distinguish reflections from damage."
+      ],
+      "cable": [
+        "a cable cross section",
+        "Check the arrangement and number of conductors, the ends of the wires and the continuity of the inner and outer insulating layers. Look for missing, displaced, bent or exposed wires."
+      ],
+      "capsule": [
+        "a pharmaceutical capsule",
+        "Check the shell for cracks, punctures, scratches and deformation. Inspect the printed marking for irregularities. A regular joining seam can be normal."
+      ],
+      "carpet": [
+        "a carpet surface",
+        "Normal fibers form a consistent weave. Examine changes in color and thread direction, cuts, holes and foreign fibers or fragments."
+      ],
+      "grid": [
+        "a wire mesh",
+        "The lines usually form a repeating lattice. Check for interrupted or bent wires, irregular openings, glue residue and foreign material."
+      ],
+      "hazelnut": [
+        "a hazelnut",
+        "Natural color and grain can vary across the shell. Look for a split, cut, hole or artificial mark that interrupts the shell surface."
+      ],
+      "leather": [
+        "a leather surface",
+        "A fine irregular grain is expected. Check for cuts, punctures, folds, discoloration or deposits that disrupt the texture."
+      ],
+      "metal_nut": [
+        "a metal nut",
+        "Inspect the shape of the outer edge and hole, the visible face and the surface finish. Look for deformation, an inverted face, unusual color or scratches. Reflective highlights can vary."
+      ],
+      "pill": [
+        "a tablet",
+        "Check the outline, surface, color, imprint and type of the tablet. Look for damage, foreign material, cracks, scratches or print irregularities."
+      ],
+      "screw": [
+        "a screw",
+        "Examine the head, neck, thread pattern and tip for scratches, deformed edges, worn threads and missing material. The orientation of the screw can vary."
+      ],
+      "tile": [
+        "a tile surface",
+        "Look for cracks, residue, discoloration, stains or localized rough areas that disrupt the background surface pattern."
+      ],
+      "toothbrush": [
+        "a toothbrush head",
+        "Inspect the bristle rows, their spacing, lengths and alignment. Check for missing, displaced, splayed or uneven bundles."
+      ],
+      "transistor": [
+        "a transistor",
+        "Check the package for damage, lead count and lead alignment. Examine whether the component is positioned correctly relative to its support."
+      ],
+      "wood": [
+        "a wooden surface",
+        "Natural grain varies. Examine the surface for openings, scratches, liquid marks and abrupt color changes that interrupt the grain."
+      ],
+      "zipper": [
+        "a zipper",
+        "Inspect the spacing and interlocking of teeth, fabric edges and surrounding cloth. Look for split, missing, distorted or rough teeth and fabric damage."
+      ]
+    }
+  },
+  "domain": {
+    "baseline": "Use the supplied inspection specification. Check details across the entire part, including small local changes. In the evidence, name the most distinctive visible feature, its shape or color, and its location. Do not repeat the inspection checklist.",
+    "sensitive": "This is a close-up inspection. Systematically check each feature against the normal specification. A single clear, small local deviation is enough for review even if the overall part looks regular. Do not dismiss a local flaw because the rest looks intact. Allow harmless natural variation. Summarize the single most diagnostic observed feature in plain English with its color, shape or pattern and location.",
+    "reference": "Images 2 and 3 are verified normal examples of this product. Evaluate image 1 only. Compare corresponding surfaces, boundaries and small details after accounting for rotation, alignment, lighting and benign differences present between the normal examples. Inspect for localized deviations from both normals. In the evidence describe the visible appearance in image 1 directly, omitting references to image numbers."
+  },
+  "policy": {
+    "bottle": "A",
+    "cable": "B",
+    "capsule": "C",
+    "carpet": "C",
+    "grid": "B",
+    "hazelnut": "A",
+    "leather": "B",
+    "metal_nut": "A",
+    "pill": "C",
+    "screw": "A",
+    "tile": "A",
+    "toothbrush": "C",
+    "transistor": "B",
+    "wood": "A",
+    "zipper": "A"
+  },
+  "komap": {
+    "order": {
+      "M0": [
+        "common",
+        "task",
+        "output"
+      ],
+      "M1": [
+        "common",
+        "task",
+        "domain",
+        "output"
+      ],
+      "M2": [
+        "common",
+        "task",
+        "domain",
+        "reference",
+        "output"
+      ]
+    },
+    "common": "Inspect only the first photo. Divide the entire photo into a 16 by 16 grid, rows top to bottom and columns left to right. Use (row,column) from (1,1) through (16,16). List selected cells in row order, combining consecutive columns as (r,start)-(r,end), inclusive. Separate entries by commas. Use the string None for an empty set. Return one JSON object only.",
+    "reference": "The two additional photos are reference examples that do not require review under the same rule. Compare them with the first photo. Report only the first photo.",
+    "KoMaP": {
+      "task": "Estimate the percentage of the entire photo covered by Primary Si and by Eutectic Si separately. Flag the photo for review only if Eutectic Si covers strictly more total area than Primary Si. Equal areas do not trigger review. For each phase separately list cells with at least about 10% coverage by that phase, even when review is not required. Cells may belong to both sets. Base the decision on total areas, not the number of grid cells.",
+      "domain": "In this dataset Primary Si often appears as relatively large dark angular particles. Eutectic Si tends to appear as finer dark flakes or strokes. Distinguish them from elongated gray Al3Ni by shape and contrast.",
+      "output": "Return keys review (0 or 1), primary_pct and eutectic_pct (numbers from 0 to 100), primary_grid and eutectic_grid (coordinate strings or None)."
+    }
+  }
+}

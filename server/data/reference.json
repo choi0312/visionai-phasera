@@ -1,0 +1,171 @@
+{
+  "specs": {
+    "bottle": "A normal glass mouth forms smooth, complete concentric rings around an unobstructed dark opening. Trace the full circumference for a jagged or chipped edge, a notch or missing piece. Also check for foreign material inside the opening. Smooth thin ring highlights are expected.",
+    "cable": "The round jacket normally holds exactly three insulated stranded cores in a triangle: green/yellow on top, blue at lower left, brown at lower right. Each has a dense copper bundle. Check for swapped colors, missing strands or cores, individual wires sticking out, visibly torn or punctured colored insulation, and cuts in the outer jacket. Reflections on metal strands and slight changes in spacing are normal.",
+    "capsule": "A smooth oblong capsule has a dark half on the left, orange half on the right, a straight joint and a white 500 imprint. Check both ends and the seam for a fine fracture, scratch, pinhole or squeeze dent. Check the printed number for damaged or malformed digits. The small logo on the dark half can vary with rotation.",
+    "carpet": "The surface has a fine, repeating woven lattice of muted fibers. Check for holes or cuts breaking rows, unusual color patches, a protruding or contrasting thread and foreign fragments. A gentle uniform tilt of the weave is normal.",
+    "grid": "The mesh should form connected wires around regular diamond-shaped openings. Rotation of the entire mesh is normal. Trace adjacent lines for local bending, a missing segment, blocked cells, threads, foreign particles or adhesive patches.",
+    "hazelnut": "A normal nut has a closed ridged brown shell with natural streaks and a rough pale attachment cap. Ignore orientation and the natural cap boundary. Examine the smooth shell for a narrow split, a cut, a round hole or an artificial printed mark.",
+    "leather": "The normal leather is evenly brown with fine irregular grain. Look for a local color mark, puncture, cut, glossy glue patch or raised fold interrupting that texture. Fine natural branching wrinkles alone are expected.",
+    "metal_nut": "A normal flat metal part has a circular central hole with a raised concentric lip and four uniformly formed outer tabs. Rotation and mild shine are normal. Check for a reversed flat face lacking the usual lip, a bent or distorted tab, a distinct color mark, or a narrow scratch crossing the surface.",
+    "pill": "The normal tablet is white and oval with sparse tiny red specks and a clear recessed FF marking. The red flecks are normally present. Check for fractures, scratches, foreign matter, abnormal overall color, a different marking or pill type, or damage to the two letters.",
+    "screw": "Orientation can vary. Follow the flat countersunk head, smooth unthreaded neck, evenly spaced helical thread ridges and sharp tip. Check for small scratches on the head or neck, missing or damaged thread sections and deformation of the tip or front edge. Ignore shadows on the background.",
+    "tile": "The normal surface has evenly distributed gray and dark speckles. Inspect for long branching cracks, sharp streaks of uniform gray, dark or colored liquid stains, translucent adhesive strips and patches where the granular pattern changes markedly.",
+    "toothbrush": "The normal head has alternating rows of blue and white bristle bundles and a slightly irregular rounded top tuft. Slightly frayed ends, varying speckles on the tips and small position shifts are normal. Review if a clear local cluster is missing, crushed, protruding or substantially splayed outside the regular pattern.",
+    "transistor": "A normal black rectangular package sits upright with three leads entering three adjacent board holes. The middle lead is straight and the two outer leads normally bend symmetrically outward. Check for a visibly cut or asymmetrically bent pin, damaged plastic case, or displaced, tilted or incorrectly mounted body.",
+    "wood": "The surface has regular lengthwise warm brown wood grain with gradual changes in shade. Look for a hole, thin scratch crossing multiple grain lines, liquid stain or abrupt unnatural color mark that locally interrupts the fibers.",
+    "zipper": "Two dark fabric strips flank an evenly interlocked chain of small alternating metal teeth. Trace the entire chain for a gap, split, uneven spacing or a crushed, rough or missing tooth. Inspect both the outer fabric borders and inner weave for tears, frayed fibers or punctures."
+  },
+  "refs": [
+    {
+      "id": "R000",
+      "category": "bottle",
+      "source": "bottle/train/good/000.png"
+    },
+    {
+      "id": "R001",
+      "category": "bottle",
+      "source": "bottle/train/good/001.png"
+    },
+    {
+      "id": "R010",
+      "category": "cable",
+      "source": "cable/train/good/000.png"
+    },
+    {
+      "id": "R011",
+      "category": "cable",
+      "source": "cable/train/good/001.png"
+    },
+    {
+      "id": "R020",
+      "category": "capsule",
+      "source": "capsule/train/good/000.png"
+    },
+    {
+      "id": "R021",
+      "category": "capsule",
+      "source": "capsule/train/good/001.png"
+    },
+    {
+      "id": "R030",
+      "category": "carpet",
+      "source": "carpet/train/good/000.png"
+    },
+    {
+      "id": "R031",
+      "category": "carpet",
+      "source": "carpet/train/good/001.png"
+    },
+    {
+      "id": "R040",
+      "category": "grid",
+      "source": "grid/train/good/000.png"
+    },
+    {
+      "id": "R041",
+      "category": "grid",
+      "source": "grid/train/good/001.png"
+    },
+    {
+      "id": "R050",
+      "category": "hazelnut",
+      "source": "hazelnut/train/good/000.png"
+    },
+    {
+      "id": "R051",
+      "category": "hazelnut",
+      "source": "hazelnut/train/good/001.png"
+    },
+    {
+      "id": "R060",
+      "category": "leather",
+      "source": "leather/train/good/000.png"
+    },
+    {
+      "id": "R061",
+      "category": "leather",
+      "source": "leather/train/good/001.png"
+    },
+    {
+      "id": "R070",
+      "category": "metal_nut",
+      "source": "metal_nut/train/good/000.png"
+    },
+    {
+      "id": "R071",
+      "category": "metal_nut",
+      "source": "metal_nut/train/good/001.png"
+    },
+    {
+      "id": "R080",
+      "category": "pill",
+      "source": "pill/train/good/000.png"
+    },
+    {
+      "id": "R081",
+      "category": "pill",
+      "source": "pill/train/good/001.png"
+    },
+    {
+      "id": "R090",
+      "category": "screw",
+      "source": "screw/train/good/000.png"
+    },
+    {
+      "id": "R091",
+      "category": "screw",
+      "source": "screw/train/good/001.png"
+    },
+    {
+      "id": "R100",
+      "category": "tile",
+      "source": "tile/train/good/000.png"
+    },
+    {
+      "id": "R101",
+      "category": "tile",
+      "source": "tile/train/good/001.png"
+    },
+    {
+      "id": "R110",
+      "category": "toothbrush",
+      "source": "toothbrush/train/good/000.png"
+    },
+    {
+      "id": "R111",
+      "category": "toothbrush",
+      "source": "toothbrush/train/good/001.png"
+    },
+    {
+      "id": "R120",
+      "category": "transistor",
+      "source": "transistor/train/good/000.png"
+    },
+    {
+      "id": "R121",
+      "category": "transistor",
+      "source": "transistor/train/good/001.png"
+    },
+    {
+      "id": "R130",
+      "category": "wood",
+      "source": "wood/train/good/000.png"
+    },
+    {
+      "id": "R131",
+      "category": "wood",
+      "source": "wood/train/good/001.png"
+    },
+    {
+      "id": "R140",
+      "category": "zipper",
+      "source": "zipper/train/good/000.png"
+    },
+    {
+      "id": "R141",
+      "category": "zipper",
+      "source": "zipper/train/good/001.png"
+    }
+  ]
+}
