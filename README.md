@@ -1,7 +1,5 @@
 # Phasera · 산업 이미지 품질검사
 
-**제품의 결함을 찾는 일과 금속 조직의 면적을 재는 일에 같은 모델을 써도 될까?**
-
 제품 외관은 정상 사진과 비교해 Qwen이 이상 징후를 설명하고, 알루미늄 합금은 U-Net이 조직별 면적을 계산한다. 두 경로 모두 작업자가 원본과 근거를 검토한 뒤 검사 기록을 확정한다.
 
 [실험 설계와 평가](docs/experiments.md) · [설치와 배포](docs/setup.md) · [결과 재계산](experiments/score.py) · [중간발표 프로젝트](https://github.com/choi0312/Microstructure-Phase-Segmentation)
